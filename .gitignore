@@ -1,0 +1,5 @@
+/shortener
+*.exe
+*.out
+.idea/
+.vscode/
